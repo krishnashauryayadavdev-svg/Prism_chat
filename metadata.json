@@ -1,0 +1,6 @@
+{
+  "name": "Prism Chat",
+  "description": "A dark-mode multimodal AI chat workspace powered by Gemini with image, PDF, text, and video uploads, live Google Search grounding, URL context, and Markdown/PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
